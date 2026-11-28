@@ -1,0 +1,176 @@
+[
+ {
+  "slug": "kitchen-gadgets-10",
+  "title": "10 Kitchen Gadgets That Feel Illegal To Own",
+  "date": "2026-11-21",
+  "items": [
+   {
+    "n": 1,
+    "name": "Electric Potato Peeler",
+    "asin": "B000X9EPT0",
+    "img": "img/B000X9EPT0.jpg",
+    "rating": 4.3,
+    "reviews": "21,792"
+   },
+   {
+    "n": 2,
+    "name": "Rotary Cheese Grater",
+    "asin": "B096LQZ99N",
+    "img": "img/B096LQZ99N.jpg",
+    "rating": 4.5,
+    "reviews": "33,065"
+   },
+   {
+    "n": 3,
+    "name": "Chicken Egg Separator",
+    "asin": "B094NTCSDJ",
+    "img": "img/B094NTCSDJ.jpg",
+    "rating": 4.5,
+    "reviews": "1,420"
+   },
+   {
+    "n": 4,
+    "name": "Snap N' Strain Clip",
+    "asin": "B01MZ14LJV",
+    "img": "img/B01MZ14LJV.jpg",
+    "rating": 4.4,
+    "reviews": "41,768"
+   },
+   {
+    "n": 5,
+    "name": "Twist Meat Shredder",
+    "asin": "B0CGRGRXPY",
+    "img": "img/B0CGRGRXPY.jpg",
+    "rating": 4.7,
+    "reviews": "27,013"
+   },
+   {
+    "n": 6,
+    "name": "Automatic Can Opener",
+    "asin": "B07FVQLBL3",
+    "img": "img/B07FVQLBL3.jpg",
+    "rating": 4.2,
+    "reviews": "120,896"
+   },
+   {
+    "n": 7,
+    "name": "Electric Salt & Pepper Set",
+    "asin": "B0DJSQQ1ZW",
+    "img": "img/B0DJSQQ1ZW.jpg",
+    "rating": 4.4,
+    "reviews": "10,153"
+   },
+   {
+    "n": 8,
+    "name": "Angry Mama Microwave Cleaner",
+    "asin": "B08SBTP9DQ",
+    "img": "img/B08SBTP9DQ.jpg",
+    "rating": 4.4,
+    "reviews": "4,021"
+   },
+   {
+    "n": 9,
+    "name": "Fullstar Veggie Chopper",
+    "asin": "B0764HS4SL",
+    "img": "img/B0764HS4SL.jpg",
+    "rating": 4.5,
+    "reviews": "122,792"
+   },
+   {
+    "n": 10,
+    "name": "Splatypus Jar Spatula",
+    "asin": "B07H7ZDBV4",
+    "img": "img/B07H7ZDBV4.jpg",
+    "rating": 4.7,
+    "reviews": "5,803"
+   }
+  ]
+ },
+ {
+  "slug": "cleaning-gadgets-10",
+  "title": "10 Cleaning Gadgets That Do The Dirty Work",
+  "date": "2026-11-29",
+  "items": [
+   {
+    "n": 1,
+    "name": "Car Cleaning Gel",
+    "asin": "B081T7N948",
+    "img": "img/B081T7N948.jpg",
+    "rating": 4.1,
+    "reviews": "101,481"
+   },
+   {
+    "n": 2,
+    "name": "Handheld Steam Cleaner",
+    "asin": "B0FR4NZN55",
+    "img": "img/B0FR4NZN55.jpg",
+    "rating": 4.1,
+    "reviews": "4,616"
+   },
+   {
+    "n": 3,
+    "name": "SonicScrubber Power Brush",
+    "asin": "B01LVV6THF",
+    "img": "img/B01LVV6THF.jpg",
+    "rating": 4.4,
+    "reviews": "33,027"
+   },
+   {
+    "n": 4,
+    "name": "ChomChom Pet Hair Roller",
+    "asin": "B0C2FMZMHP",
+    "img": "img/B0C2FMZMHP.jpg",
+    "rating": 4.5,
+    "reviews": "206,435"
+   },
+   {
+    "n": 5,
+    "name": "Ultrasonic Jewelry Cleaner",
+    "asin": "B0F6NJCGSN",
+    "img": "img/B0F6NJCGSN.jpg",
+    "rating": 4.5,
+    "reviews": "1,683"
+   },
+   {
+    "n": 6,
+    "name": "Ceiling Fan Duster",
+    "asin": "B0DKGZMQPR",
+    "img": "img/B0DKGZMQPR.jpg",
+    "rating": 4.5,
+    "reviews": "2,817"
+   },
+   {
+    "n": 7,
+    "name": "Damp Dusting Sponge",
+    "asin": "B0C4TRGP4F",
+    "img": "img/B0C4TRGP4F.jpg",
+    "rating": 4.4,
+    "reviews": "2,854"
+   },
+   {
+    "n": 8,
+    "name": "JustHang Shower Squeegee",
+    "asin": "B0F24MHHFD",
+    "img": "img/B0F24MHHFD.jpg",
+    "rating": 4.8,
+    "reviews": "10,423"
+   },
+   {
+    "n": 9,
+    "name": "Drain Hair Clog Remover",
+    "asin": "B089R694YM",
+    "img": "img/B089R694YM.jpg",
+    "rating": 4.5,
+    "reviews": "11,451"
+   },
+   {
+    "n": 10,
+    "name": "Self-Cleaning Broom Set",
+    "asin": "B09SYYRBVP",
+    "img": "img/B09SYYRBVP.jpg",
+    "rating": 4.5,
+    "reviews": "53,339"
+   }
+  ]
+ }
+]
