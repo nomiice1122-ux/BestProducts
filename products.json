@@ -1,5 +1,305 @@
 [
  {
+  "asin": "B0973DGD8P",
+  "name": "Vacuum Storage Bags",
+  "link": "https://www.amazon.com/dp/B0973DGD8P?tag=nomanstorydea-20",
+  "img": "img/B0973DGD8P.jpg",
+  "rating": 4.3,
+  "reviews": "82,534",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "asin": "B0DPJFPFFQ",
+  "name": "Hooded Travel Pillow",
+  "link": "https://www.amazon.com/dp/B0DPJFPFFQ?tag=nomanstorydea-20",
+  "img": "img/B0DPJFPFFQ.jpg",
+  "rating": 4.3,
+  "reviews": "1,260",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "asin": "B07TXCCQGP",
+  "name": "Luggage Cup Holder",
+  "link": "https://www.amazon.com/dp/B07TXCCQGP?tag=nomanstorydea-20",
+  "img": "img/B07TXCCQGP.jpg",
+  "rating": 4.4,
+  "reviews": "3,186",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "asin": "B07T8KL6C6",
+  "name": "Airplane Phone Holder",
+  "link": "https://www.amazon.com/dp/B07T8KL6C6?tag=nomanstorydea-20",
+  "img": "img/B07T8KL6C6.jpg",
+  "rating": 4.6,
+  "reviews": "22,978",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "asin": "B0BJ43ZXX4",
+  "name": "Luggage Bungee Strap",
+  "link": "https://www.amazon.com/dp/B0BJ43ZXX4?tag=nomanstorydea-20",
+  "img": "img/B0BJ43ZXX4.jpg",
+  "rating": 4.5,
+  "reviews": "2,769",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "asin": "B0CL6CXMGZ",
+  "name": "Seat Strap Travel Pillow",
+  "link": "https://www.amazon.com/dp/B0CL6CXMGZ?tag=nomanstorydea-20",
+  "img": "img/B0CL6CXMGZ.jpg",
+  "rating": 4.2,
+  "reviews": "1,078",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "asin": "B0D4215HCX",
+  "name": "Retractable Car Charger",
+  "link": "https://www.amazon.com/dp/B0D4215HCX?tag=nomanstorydea-20",
+  "img": "img/B0D4215HCX.jpg",
+  "rating": 4.5,
+  "reviews": "26,072",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 7
+   }
+  ]
+ },
+ {
+  "asin": "B0924H4XB9",
+  "name": "Tech Organizer Pouch",
+  "link": "https://www.amazon.com/dp/B0924H4XB9?tag=nomanstorydea-20",
+  "img": "img/B0924H4XB9.jpg",
+  "rating": 4.6,
+  "reviews": "40,918",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "asin": "B0D99J3X5L",
+  "name": "Compression Packing Cubes",
+  "link": "https://www.amazon.com/dp/B0D99J3X5L?tag=nomanstorydea-20",
+  "img": "img/B0D99J3X5L.jpg",
+  "rating": 4.6,
+  "reviews": "10,985",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 9
+   }
+  ]
+ },
+ {
+  "asin": "B0DKBZ28T4",
+  "name": "Travel Power Strip",
+  "link": "https://www.amazon.com/dp/B0DKBZ28T4?tag=nomanstorydea-20",
+  "img": "img/B0DKBZ28T4.jpg",
+  "rating": 4.7,
+  "reviews": "3,716",
+  "videos": [
+   {
+    "slug": "travel-gadgets-10",
+    "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+    "n": 10
+   }
+  ]
+ },
+ {
+  "asin": "B0BHYZV3HY",
+  "name": "Pet Grooming Vacuum",
+  "link": "https://www.amazon.com/dp/B0BHYZV3HY?tag=nomanstorydea-20",
+  "img": "img/B0BHYZV3HY.jpg",
+  "rating": 4.6,
+  "reviews": "14,194",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "asin": "B008FNKQSU",
+  "name": "Swivel Pooper Scooper",
+  "link": "https://www.amazon.com/dp/B008FNKQSU?tag=nomanstorydea-20",
+  "img": "img/B008FNKQSU.jpg",
+  "rating": 4.5,
+  "reviews": "100,185",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "asin": "B01N64DCPR",
+  "name": "MudBuster Paw Cleaner",
+  "link": "https://www.amazon.com/dp/B01N64DCPR?tag=nomanstorydea-20",
+  "img": "img/B01N64DCPR.jpg",
+  "rating": 4.4,
+  "reviews": "25,376",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "asin": "B07YKRPYJH",
+  "name": "3-Way Cat Tunnel",
+  "link": "https://www.amazon.com/dp/B07YKRPYJH?tag=nomanstorydea-20",
+  "img": "img/B07YKRPYJH.jpg",
+  "rating": 4.6,
+  "reviews": "19,297",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "asin": "B09F5ZYV7M",
+  "name": "Dog Water Bottle",
+  "link": "https://www.amazon.com/dp/B09F5ZYV7M?tag=nomanstorydea-20",
+  "img": "img/B09F5ZYV7M.jpg",
+  "rating": 4.7,
+  "reviews": "8,336",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "asin": "B09XXPCB4T",
+  "name": "Dog Puzzle Toy",
+  "link": "https://www.amazon.com/dp/B09XXPCB4T?tag=nomanstorydea-20",
+  "img": "img/B09XXPCB4T.jpg",
+  "rating": 4.4,
+  "reviews": "9,686",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "asin": "B09FPTDBRZ",
+  "name": "Suction Lick Mat",
+  "link": "https://www.amazon.com/dp/B09FPTDBRZ?tag=nomanstorydea-20",
+  "img": "img/B09FPTDBRZ.jpg",
+  "rating": 4.4,
+  "reviews": "8,844",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 7
+   }
+  ]
+ },
+ {
+  "asin": "B07X836SW9",
+  "name": "Dog Car Seat Belt",
+  "link": "https://www.amazon.com/dp/B07X836SW9?tag=nomanstorydea-20",
+  "img": "img/B07X836SW9.jpg",
+  "rating": 4.6,
+  "reviews": "37,937",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 8
+   }
+  ]
+ },
+ {
+  "asin": "B07JNM8PYW",
+  "name": "Dog Potty Bells",
+  "link": "https://www.amazon.com/dp/B07JNM8PYW?tag=nomanstorydea-20",
+  "img": "img/B07JNM8PYW.jpg",
+  "rating": 4.6,
+  "reviews": "28,444",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 9
+   }
+  ]
+ },
+ {
+  "asin": "B0C5X2G933",
+  "name": "Automatic Cat Feeder",
+  "link": "https://www.amazon.com/dp/B0C5X2G933?tag=nomanstorydea-20",
+  "img": "img/B0C5X2G933.jpg",
+  "rating": 4.6,
+  "reviews": "4,625",
+  "videos": [
+   {
+    "slug": "pet-gadgets-10",
+    "title": "10 Pet Gadgets Every Owner Needs",
+    "n": 10
+   }
+  ]
+ },
+ {
   "asin": "B081T7N948",
   "name": "Car Cleaning Gel",
   "link": "https://www.amazon.com/dp/B081T7N948?tag=nomanstorydea-20",

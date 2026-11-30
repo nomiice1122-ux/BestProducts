@@ -172,5 +172,179 @@
     "reviews": "53,339"
    }
   ]
+ },
+ {
+  "slug": "travel-gadgets-10",
+  "title": "10 Travel Gadgets You'll Wish You Had Sooner",
+  "date": "2026-11-30",
+  "items": [
+   {
+    "n": 1,
+    "name": "Vacuum Storage Bags",
+    "asin": "B0973DGD8P",
+    "img": "img/B0973DGD8P.jpg",
+    "rating": 4.3,
+    "reviews": "82,534"
+   },
+   {
+    "n": 2,
+    "name": "Hooded Travel Pillow",
+    "asin": "B0DPJFPFFQ",
+    "img": "img/B0DPJFPFFQ.jpg",
+    "rating": 4.3,
+    "reviews": "1,260"
+   },
+   {
+    "n": 3,
+    "name": "Luggage Cup Holder",
+    "asin": "B07TXCCQGP",
+    "img": "img/B07TXCCQGP.jpg",
+    "rating": 4.4,
+    "reviews": "3,186"
+   },
+   {
+    "n": 4,
+    "name": "Airplane Phone Holder",
+    "asin": "B07T8KL6C6",
+    "img": "img/B07T8KL6C6.jpg",
+    "rating": 4.6,
+    "reviews": "22,978"
+   },
+   {
+    "n": 5,
+    "name": "Luggage Bungee Strap",
+    "asin": "B0BJ43ZXX4",
+    "img": "img/B0BJ43ZXX4.jpg",
+    "rating": 4.5,
+    "reviews": "2,769"
+   },
+   {
+    "n": 6,
+    "name": "Seat Strap Travel Pillow",
+    "asin": "B0CL6CXMGZ",
+    "img": "img/B0CL6CXMGZ.jpg",
+    "rating": 4.2,
+    "reviews": "1,078"
+   },
+   {
+    "n": 7,
+    "name": "Retractable Car Charger",
+    "asin": "B0D4215HCX",
+    "img": "img/B0D4215HCX.jpg",
+    "rating": 4.5,
+    "reviews": "26,072"
+   },
+   {
+    "n": 8,
+    "name": "Tech Organizer Pouch",
+    "asin": "B0924H4XB9",
+    "img": "img/B0924H4XB9.jpg",
+    "rating": 4.6,
+    "reviews": "40,918"
+   },
+   {
+    "n": 9,
+    "name": "Compression Packing Cubes",
+    "asin": "B0D99J3X5L",
+    "img": "img/B0D99J3X5L.jpg",
+    "rating": 4.6,
+    "reviews": "10,985"
+   },
+   {
+    "n": 10,
+    "name": "Travel Power Strip",
+    "asin": "B0DKBZ28T4",
+    "img": "img/B0DKBZ28T4.jpg",
+    "rating": 4.7,
+    "reviews": "3,716"
+   }
+  ]
+ },
+ {
+  "slug": "pet-gadgets-10",
+  "title": "10 Pet Gadgets Every Owner Needs",
+  "date": "2026-11-30",
+  "items": [
+   {
+    "n": 1,
+    "name": "Pet Grooming Vacuum",
+    "asin": "B0BHYZV3HY",
+    "img": "img/B0BHYZV3HY.jpg",
+    "rating": 4.6,
+    "reviews": "14,194"
+   },
+   {
+    "n": 2,
+    "name": "Swivel Pooper Scooper",
+    "asin": "B008FNKQSU",
+    "img": "img/B008FNKQSU.jpg",
+    "rating": 4.5,
+    "reviews": "100,185"
+   },
+   {
+    "n": 3,
+    "name": "MudBuster Paw Cleaner",
+    "asin": "B01N64DCPR",
+    "img": "img/B01N64DCPR.jpg",
+    "rating": 4.4,
+    "reviews": "25,376"
+   },
+   {
+    "n": 4,
+    "name": "3-Way Cat Tunnel",
+    "asin": "B07YKRPYJH",
+    "img": "img/B07YKRPYJH.jpg",
+    "rating": 4.6,
+    "reviews": "19,297"
+   },
+   {
+    "n": 5,
+    "name": "Dog Water Bottle",
+    "asin": "B09F5ZYV7M",
+    "img": "img/B09F5ZYV7M.jpg",
+    "rating": 4.7,
+    "reviews": "8,336"
+   },
+   {
+    "n": 6,
+    "name": "Dog Puzzle Toy",
+    "asin": "B09XXPCB4T",
+    "img": "img/B09XXPCB4T.jpg",
+    "rating": 4.4,
+    "reviews": "9,686"
+   },
+   {
+    "n": 7,
+    "name": "Suction Lick Mat",
+    "asin": "B09FPTDBRZ",
+    "img": "img/B09FPTDBRZ.jpg",
+    "rating": 4.4,
+    "reviews": "8,844"
+   },
+   {
+    "n": 8,
+    "name": "Dog Car Seat Belt",
+    "asin": "B07X836SW9",
+    "img": "img/B07X836SW9.jpg",
+    "rating": 4.6,
+    "reviews": "37,937"
+   },
+   {
+    "n": 9,
+    "name": "Dog Potty Bells",
+    "asin": "B07JNM8PYW",
+    "img": "img/B07JNM8PYW.jpg",
+    "rating": 4.6,
+    "reviews": "28,444"
+   },
+   {
+    "n": 10,
+    "name": "Automatic Cat Feeder",
+    "asin": "B0C5X2G933",
+    "img": "img/B0C5X2G933.jpg",
+    "rating": 4.6,
+    "reviews": "4,625"
+   }
+  ]
  }
 ]
