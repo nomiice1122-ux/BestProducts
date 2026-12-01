@@ -346,5 +346,266 @@
     "reviews": "4,625"
    }
   ]
+ },
+ {
+  "slug": "desk-gadgets-10",
+  "title": "10 Desk Gadgets That Make Work Better",
+  "date": "2026-12-02",
+  "items": [
+   {
+    "n": 1,
+    "name": "Monitor Light Bar",
+    "asin": "B08DKQ3JG1",
+    "img": "img/B08DKQ3JG1.jpg",
+    "rating": 4.6,
+    "reviews": "13,998"
+   },
+   {
+    "n": 2,
+    "name": "Cat Sticky Note Holder",
+    "asin": "B00I4HV3TS",
+    "img": "img/B00I4HV3TS.jpg",
+    "rating": 4.8,
+    "reviews": "15,936"
+   },
+   {
+    "n": 3,
+    "name": "Desktop Boxing Ring",
+    "asin": "0762460806",
+    "img": "img/0762460806.jpg",
+    "rating": 4.4,
+    "reviews": "8,031"
+   },
+   {
+    "n": 4,
+    "name": "Fidget Cube",
+    "asin": "B0CVYK21SN",
+    "img": "img/B0CVYK21SN.jpg",
+    "rating": 4.4,
+    "reviews": "22,619"
+   },
+   {
+    "n": 5,
+    "name": "RGB Mouse Pad",
+    "asin": "B07L4BGL3D",
+    "img": "img/B07L4BGL3D.jpg",
+    "rating": 4.7,
+    "reviews": "15,833"
+   },
+   {
+    "n": 6,
+    "name": "Dual Monitor Mount",
+    "asin": "B009S750LA",
+    "img": "img/B009S750LA.jpg",
+    "rating": 4.6,
+    "reviews": "61,096"
+   },
+   {
+    "n": 7,
+    "name": "Adjustable Phone Stand",
+    "asin": "B07Z82895W",
+    "img": "img/B07Z82895W.jpg",
+    "rating": 4.5,
+    "reviews": "71,879"
+   },
+   {
+    "n": 8,
+    "name": "Desk Terrarium",
+    "asin": "B07D29P5Z1",
+    "img": "img/B07D29P5Z1.jpg",
+    "rating": 4.6,
+    "reviews": "16,415"
+   },
+   {
+    "n": 9,
+    "name": "Leather Desk Pad",
+    "asin": "B0C5H5TWVP",
+    "img": "img/B0C5H5TWVP.jpg",
+    "rating": 4.7,
+    "reviews": "23,129"
+   },
+   {
+    "n": 10,
+    "name": "Foldable iPad Stand",
+    "asin": "B0BTDHQJ6X",
+    "img": "img/B0BTDHQJ6X.jpg",
+    "rating": 4.6,
+    "reviews": "19,396"
+   }
+  ]
+ },
+ {
+  "slug": "car-gadgets-10",
+  "title": "10 Car Gadgets You'll Wish You Had Sooner",
+  "date": "2026-12-02",
+  "items": [
+   {
+    "n": 1,
+    "name": "Portable Tire Inflator",
+    "asin": "B07QR4Q42L",
+    "img": "img/B07QR4Q42L.jpg",
+    "rating": 4.5,
+    "reviews": "107,618"
+   },
+   {
+    "n": 2,
+    "name": "Headrest Hooks",
+    "asin": "B07SGBR7T8",
+    "img": "img/B07SGBR7T8.jpg",
+    "rating": 4.6,
+    "reviews": "54,698"
+   },
+   {
+    "n": 3,
+    "name": "Vent Phone Holder",
+    "asin": "B0CHYBKQPM",
+    "img": "img/B0CHYBKQPM.jpg",
+    "rating": 4.4,
+    "reviews": "45,184"
+   },
+   {
+    "n": 4,
+    "name": "Govee Interior LEDs",
+    "asin": "B07Q6CPQK4",
+    "img": "img/B07Q6CPQK4.jpg",
+    "rating": 4.4,
+    "reviews": "80,294"
+   },
+   {
+    "n": 5,
+    "name": "resqme Escape Tool",
+    "asin": "B01G6C18EC",
+    "img": "img/B01G6C18EC.jpg",
+    "rating": 4.6,
+    "reviews": "12,166"
+   },
+   {
+    "n": 6,
+    "name": "MagSafe Suction Mount",
+    "asin": "B0F6D28F7R",
+    "img": "img/B0F6D28F7R.jpg",
+    "rating": 4.3,
+    "reviews": "24,384"
+   },
+   {
+    "n": 7,
+    "name": "Snow Brush & Scraper",
+    "asin": "B07V37GVY9",
+    "img": "img/B07V37GVY9.jpg",
+    "rating": 4.6,
+    "reviews": "32,475"
+   },
+   {
+    "n": 8,
+    "name": "Window Breaker 2-Pack",
+    "asin": "B073JCMTW2",
+    "img": "img/B073JCMTW2.jpg",
+    "rating": 4.8,
+    "reviews": "36,587"
+   },
+   {
+    "n": 9,
+    "name": "Windshield Cleaner Tool",
+    "asin": "B08C7K99WW",
+    "img": "img/B08C7K99WW.jpg",
+    "rating": 4.4,
+    "reviews": "26,176"
+   },
+   {
+    "n": 10,
+    "name": "Magnetic Wristband",
+    "asin": "B01HRCU3SW",
+    "img": "img/B01HRCU3SW.jpg",
+    "rating": 4.7,
+    "reviews": "21,733"
+   }
+  ]
+ },
+ {
+  "slug": "christmas-gifts-10",
+  "title": "10 Christmas Gifts They'll Actually Use",
+  "date": "2026-12-02",
+  "items": [
+   {
+    "n": 1,
+    "name": "Hand Casting Kit",
+    "asin": "B01E4LWBLQ",
+    "img": "img/B01E4LWBLQ.jpg",
+    "rating": 4.6,
+    "reviews": "46,849"
+   },
+   {
+    "n": 2,
+    "name": "Toilet Night Light",
+    "asin": "B01HTU9TLY",
+    "img": "img/B01HTU9TLY.jpg",
+    "rating": 4.3,
+    "reviews": "14,643"
+   },
+   {
+    "n": 3,
+    "name": "Charcuterie Board",
+    "asin": "B01DTFF0Y8",
+    "img": "img/B01DTFF0Y8.jpg",
+    "rating": 4.8,
+    "reviews": "12,673"
+   },
+   {
+    "n": 4,
+    "name": "Screw Extractor Set",
+    "asin": "B0BTNT4225",
+    "img": "img/B0BTNT4225.jpg",
+    "rating": 4.2,
+    "reviews": "10,619"
+   },
+   {
+    "n": 5,
+    "name": "Burt's Bees Gift Set",
+    "asin": "B00VK5SG46",
+    "img": "img/B00VK5SG46.jpg",
+    "rating": 4.7,
+    "reviews": "19,593"
+   },
+   {
+    "n": 6,
+    "name": "Warm Wool Socks",
+    "asin": "B07YFLTR2L",
+    "img": "img/B07YFLTR2L.jpg",
+    "rating": 4.6,
+    "reviews": "23,347"
+   },
+   {
+    "n": 7,
+    "name": "Shower Steamers",
+    "asin": "B07L5QGF38",
+    "img": "img/B07L5QGF38.jpg",
+    "rating": 4.4,
+    "reviews": "40,711"
+   },
+   {
+    "n": 8,
+    "name": "Heated Neck Massager",
+    "asin": "B07WJSY2G8",
+    "img": "img/B07WJSY2G8.jpg",
+    "rating": 4.3,
+    "reviews": "33,328"
+   },
+   {
+    "n": 9,
+    "name": "Soft Throw Blanket",
+    "asin": "B0BPLB81LX",
+    "img": "img/B0BPLB81LX.jpg",
+    "rating": 4.6,
+    "reviews": "29,633"
+   },
+   {
+    "n": 10,
+    "name": "Hanging Toiletry Bag",
+    "asin": "B083X648R2",
+    "img": "img/B083X648R2.jpg",
+    "rating": 4.8,
+    "reviews": "65,319"
+   }
+  ]
  }
 ]
